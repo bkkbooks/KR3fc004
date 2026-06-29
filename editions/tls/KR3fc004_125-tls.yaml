@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/125
+seq: 125
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:ae2cf41a0ef649d35a158d2af840590e02e8d777ef67a2f654232d41799a1d25

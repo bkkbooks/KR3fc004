@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/174
+seq: 174
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 數置翁八以五因之得四十即雞翁直錢又置雞母一十一以三因之得三十三即雞母直又置雞雛八十一以三除之得二十七即雞雛直合前問又草曰置雞翁八增四得一十二雞母一十一减七得四雞雛八十一益三得八十四得百雞之數如前求之得百錢之數亦合前問又草曰置雞翁八减四得四雞母一十一增七得一十八雞雛八十一損三得七十八如前求之各得百雞百錢之數亦合前問張丘建算經卷下
+  hash: sha256:f9eed51ca97a3f891a599199680d8c9373a9ce00b68183257cd82b11dd9c6d71
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:75c254333373f1b38899eedeb0e645953bfc2674096bc773814d1c6fb7bc6f6a

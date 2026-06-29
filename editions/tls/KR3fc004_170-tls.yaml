@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/170
+seq: 170
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 五百六十以二十六除之得六十人數合前問今有雞翁一直錢五雞母一直錢三雞雛三直錢一凢百錢買雞百𨾏問雞翁母雛各幾何荅曰雞翁四直錢二十雞母十八直錢五十四雞雛七十八直錢二十六又荅雞翁八直錢四十雞母十一直錢三十三雞雛八十一直錢二十七又荅雞翁十二直錢六十雞母四直錢十二雞雛八十四直錢二十八術曰雞翁每増四雞母每减七雞雛每益三即得所以然者其多少互相通融於同價則無術可窮盡其理
+  hash: sha256:833bbe0aa52f5f635bb93afbed0e3fb5fdf923d44a71d05e921b0c9103c0ed68
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:fff0a46dfe1b7b7703c98af2625991589062560e3a55f9e9fe96c08c3ffc7595

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/124
+seq: 124
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十九餘三十五以中錦五疋除之得七疋是中錦之直求上錦以中錦價乗右行中錦得一十四以下錦直乗下錦得四共一十八以减下直四十五餘二十七以上錦三除之得九疋合前問今有孟仲季兄弟三人各持絹不知疋數大兄謂二弟曰我得汝等絹各半得滿七十九疋中弟曰我得兄弟絹各半得滿六十八疋小弟曰我得二兄絹各半得滿五十七疋問兄弟本持絹各幾何荅曰孟五十六疋仲三十四疋季一十二疋術曰大兄二中弟一小弟一合一百五十八疋大兄一中弟二小弟一合一百三十六疋大兄一中弟一小弟二合一百一十四疋如方程而求即得
+  hash: sha256:e06e7cd45c2766e2c84de0af1d0c0e4634daacf3f5e3feb81d46003f3a327951
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:41187ed240bef251829906c5884a301f6941def7fbbef7028006aab2f4f0752e

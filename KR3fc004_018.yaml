@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 行一百二十丙行九十各求等數得三十為法除周棧數得十日法餘二十五各以五除之法得六餘得五各以三十約之甲乙丙行數乃甲得五周乙得四周丙得三周合前問今有內營周七百二十步中營周九百六十步外營周一千二百步甲乙丙三人直夜甲行內營乙行中營丙行外營俱發南門甲行九乙行七丙行五問各行幾何周俱到南門答曰甲行十二周乙行七周丙行四周術曰以內中外周步數互乘甲乙丙行率求等數約之各得行周草曰置內營七百二十步於左上中營九百六十步於中外營一千二百步於下又各以二百四十約之內營得四外營得三
+  hash: sha256:6b3d33e0b504b7537c1667d2a9570bce55a43caf4c3c0e6adbd26bdbd9be9edd
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:c90605a2f139a7fe119e65a4de2658a85e3478be418c70a4cb7f0988d153cef9

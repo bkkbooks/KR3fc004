@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/92
+seq: 92
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 答曰醑酒二㪷八升七分升之四清酒二㪷一升七分升之三術曰置得酒㪷數以清酒直數乘之减去持粟㪷數餘為醑酒實又置得酒㪷數以醑酒直數乘之以减持粟㪷數餘為清酒實各以二直相减餘為法實如法而一即得以盈不足為之亦得草曰置得五㪷以清酒十量乘之得五斛减持去粟三斛餘二斛為醑酒實又置酒五㪷以醑酒三量乘之得一斛五㪷以减三斛餘一斛五㪷為清酒實以三减十餘七為法除醑酒實得二㪷八升七分升之四又以法除清酒實得二㪷一升七分升之三合前問今有田積一十二萬七千四百四十九步問為方幾何答曰三百五十七步
+  hash: sha256:a00ca1905f0c624ebc792a8efb19200ebbd09a63a2a96f7aef4135be893c35a9
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:310690add89589d79ec7ff43859e1fc5a415eef6f7baacbca60abf05cf28f81a

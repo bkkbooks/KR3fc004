@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/52
+seq: 52
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 為法以償錢乘一匹尺數為實實如法而一草曰置七日三匹絹日息三尺共九尺以乘七日得六十三尺以减八十尺餘一十七尺為法又置償錢三百以四十尺乘之得一萬二千錢以一十七為法除之得七百五文餘十七分錢之十五合前問今有金方七銀方九稱之適相當交易其一金輕七兩問金銀各重幾何答曰金方重十五兩十八銖銀方重十二兩六銖術曰金銀方數相乘各以半輕數乘之為實以超方數乘金銀方數各自為法實如法而一草曰置金方七銀方九相乘得六十三以半輕數三兩半乘得二百二十兩半又以金銀超方數二以乘金方數得一十四為
+  hash: sha256:7824b23e3c7bf4e409204e2953f6cec49b9754ad7b0bbbe205705e3e01c9bbbd
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:b964473d63b6cc4e6ecae3dc76eec95c45090d5d0ff119ee2d56922377065b3e

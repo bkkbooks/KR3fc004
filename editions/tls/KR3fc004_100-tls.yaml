@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/100
+seq: 100
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 漢中郡守前司𨽻臣甄鸞注經唐朝議大夫行太史令上輕車都尉臣李淳風等奉勑注釋唐筭學愽士臣劉孝孫撰細草
+  hash: sha256:45134f3dbabaf0d2c93b60447a6ea341a9ffd4624073adb64efa2f9b9a4d8329
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:30fee0d2988e7bbc7aa9358825637b0148068fdec1e2f1f2baed63d63ad332b4

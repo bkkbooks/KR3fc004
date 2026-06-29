@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/72
+seq: 72
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 上方六尺問斬髙幾何荅曰九尺術曰令上方尺數乗髙尺數爲實以下方尺數爲法實如法而一臣淳風等謹按此術下方爲勾率髙爲股率上方爲今有見勾數以見勾乗股率如勾率而一即得草曰置上方六尺以乗髙三十又得一百八十尺以下方二十尺爲法實得九尺合前問今有方𠅘下方三丈上方一丈髙二丈五尺欲接築爲方錐問接築髙幾何荅曰一丈二尺五寸術曰置上方尺數以髙乗之爲實以上方尺數减下方尺數餘爲法實如法而一草曰置上方十尺以髙二十五尺乗之得二百五十尺以上方一丈减下方三丈餘二丈爲法除實得一丈二尺五寸乃合前問
+  hash: sha256:c14f099402876f937d38ef9e1ae29855a45b46f6aaaae26b878edbb8371be7ef
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:1955ed0b89078d0d9a9f55a00f4630abc82e2d6f99d52212b8eace9f63b9ac38

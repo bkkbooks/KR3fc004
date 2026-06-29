@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/88
+seq: 88
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 六乘之內子三得六十七以减一百一十二餘四十五為法以法除太倉里數三千一十五得六十七里合前問今有人持錢之洛賈利五之𥘉返歸一萬六千第二返歸一萬七千第三返歸一萬八千第四返歸一萬九千第五返歸二萬凡五返歸本利俱盡問本錢幾何答曰三萬五千三百二十六錢一萬六千八百七分錢之五千九百一十八術曰置後返歸錢數以五乘之以七乘第四返歸錢數加之以五乘之以四十九乘第三返歸錢數加之以五乘之以三百四十三乘第二返歸錢數加之以五乘之以二千四百一乘𥘉返歸錢數加之以五乘之以一萬六千八百七而一得本錢數一法盈不足術為之亦得草曰置最後返錢數以五乘之得十萬又
+  hash: sha256:b8aebe26686364bcc2e902aa39edcd142af6a1830f16eb4cba046a6db93de0b9
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:b8054abcfa0ef6f27efbecd9df27fdde8c4eb3cab5bc8ea78788fa923d9ef2d1

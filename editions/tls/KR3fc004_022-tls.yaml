@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc004/tls/v1/juan/22
+seq: 22
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 今有葭生於池中出水三尺去岸一丈引葭趨岸不及一尺問葭長及水深各幾何荅曰葭長一丈五尺水深一丈二尺術曰置葭去岸尺數以不及尺數减之餘自相乘以出水尺數而一所得加出水而半之得葭長减出水尺數即得水深草曰置去岸一丈减不及一尺餘有九尺自乘之得八十一尺以出水三尺除之得二丈七尺加出水三尺共得三丈半之得葭長一丈五尺减出水三尺餘水深一丈二尺合問今有木不知逺近髙下立一表髙七尺人去表九歩立望表頭適與木邪平人目去地七尺二寸又去表三十歩薄地遥望表頭亦與木端邪平問木去表及髙幾何荅曰
+  hash: sha256:f6d904e26df95bb6c436f76d3efae5e27c46dad4ea876f05a3e749d72777aac2
+metadata:
+  title: 張丘建算經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc004.xml
+hash: sha256:58ff4b70eace63ae030b4c10c01e3d80086a8c7e853c27c671ce8a7f279e4fbc
